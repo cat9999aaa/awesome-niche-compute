@@ -13,7 +13,6 @@
 | 照片 → 可编辑 3D | [能重开的 Blender 工程、GLB 及尺寸核对](docs/WORKFLOWS.md) |
 | 访谈、扫描件与视频 | [三条带一手出处的公开案例](docs/CASEBOOK.md) |
 | 170HX 40G 样卡 | [持有人报告；显存实用与连续负载另验](docs/170HX-40G.md) |
-
 | [收藏夹](docs/BOOKMARKS.md) | 来自每日杂货、MAX 395 总索引和近期日报 |
 
 **硬件路线:** [Ryzen AI MAX+ 395 ↔ DGX Spark](docs/max395-vs-dgx-spark.md)
