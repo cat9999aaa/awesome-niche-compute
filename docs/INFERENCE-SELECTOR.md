@@ -21,8 +21,10 @@
 | 候选 | 模型 / 引擎 | 生成速度 | 原始出处 |
 | --- | --- | ---: | --- |
 | AMD Ryzen AI Max+ 395 128GB | Recursive Flint 40B-A2.5B / Halogen | 98 tok/s | [社区记录](https://www.reddit.com/r/StrixHalo/comments/1xcxjpv/) |
-| NVIDIA DGX Spark（单机） | Qwen3.8-Flash-Next / TensorFold | 130.1 tok/s | [发布者记录](https://x.com/Leoskie_L/status/2115262189506535697) |
-| Apple M5 Max 128GB | Nemotron-3.5-Lightning-30B-A3B / TensorFold（投机解码） | 279.7 tok/s | [提交记录](https://github.com/sybil-solutions/local-ai-registry/pull/638) |
+| NVIDIA DGX Spark（单机） | Qwen3.8-Flash-Next / TensorFold（投机解码） | 130.1 tok/s | [发布者记录](https://x.com/Leoskie_L/status/2115262189506535697) |
+| Apple M5 Max 128GB | Nemotron-3.5-Lightning-30B-A3B / TensorFold（投机解码） | 279.7 tok/s | [natefriedman 提交记录](https://github.com/sybil-solutions/local-ai-registry/pull/638) |
+
+**Mac 这条能追到的条件：** 原始提交记录了 TensorFold `f38491ee`、4-bit + MTP。256K 是配方设置，测试表给出的上下文为 213,575 tokens。另一次 121,200 tokens 的长文检索通过，表里的 41.6 秒属于那次检索，不是首字延迟。
 
 **接回我们的地图：** [Max+ 395 与 DGX Spark](max395-vs-dgx-spark.md)看软件栈和系统差异；[170HX 40G 样卡](170HX-40G.md)走独立验证，不套用其他显存版本，也不把上游已有历史条目当成本站样卡实测；做生图、视频或数字人请走[工作流](WORKFLOWS.md)，验收每图/每段视频的耗时和成片质量，别用文本 tok/s 代替。
 
@@ -38,4 +40,4 @@
 
 **去重规则：** 同一原始运行记录被转发、翻译或换链接，只留一条；同配置的不同上下文或并发作为同一配方的工况，不再计作不同硬件。版本、精度、后端、卡数或关键测量条件确实不同，就分开标注；缺字段保留未知。
 
-数据来源：**Awesome Local Inference Recipes contributors**，[上游数据库](https://github.com/raytone-lab/awesome-local-inference-recipes) · [数据授权说明](https://github.com/raytone-lab/awesome-local-inference-recipes/blob/main/LICENSE-DATA) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。本站只摘取上表三项，重排并补充选型与验收口径；未镜像数据库，原帖和截图没有被重新授权。
+数据来源：**Awesome Local Inference Recipes contributors**，[上游数据库](https://github.com/raytone-lab/awesome-local-inference-recipes)（[Raytone-Lab 的 GitHub 组织页](https://github.com/raytone-lab)列出的 X 账号：[@RaytoneHQ](https://x.com/RaytoneHQ)） · [数据授权说明](https://github.com/raytone-lab/awesome-local-inference-recipes/blob/main/LICENSE-DATA) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。本站只摘取上表三项，重排并补充选型与验收口径；未镜像数据库，原帖和截图没有被重新授权。
