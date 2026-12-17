@@ -13,7 +13,6 @@ Start with what you need to deliver, then pick a machine. Find repeatable workfl
 | Photo → editable 3D | [Reopenable Blender project, GLB and a dimensional check](docs/WORKFLOWS.md) |
 | Interviews, scans and video | [Three public cases with first-party evidence](docs/CASEBOOK.md) |
 | 170HX 40G sample | [Owner-reported; usable memory and sustained load not yet verified](docs/170HX-40G.md) |
-
 | [Workstation bookmarks](docs/BOOKMARKS.md) | Curated projects and experiment notes |
 
 **Hardware routes:** [Ryzen AI MAX+ 395 ↔ DGX Spark](docs/max395-vs-dgx-spark.md)
