@@ -13,7 +13,6 @@
 | 写真 → 編集可能な 3D | [再編集できる Blender ファイル、GLB、寸法確認](docs/WORKFLOWS.md) |
 | インタビュー・スキャン・動画 | [一次資料付きの公開事例3件](docs/CASEBOOK.md) |
 | 170HX 40G の実機サンプル | [所有者の報告。実使用容量と連続負荷は未確認](docs/170HX-40G.md) |
-
 | [ワークステーションのブックマーク](docs/BOOKMARKS.md) | 保存したプロジェクトと検証記録 |
 
 **ハードウェアの選び方:** [Ryzen AI MAX+ 395 ↔ DGX Spark](docs/max395-vs-dgx-spark.md)
