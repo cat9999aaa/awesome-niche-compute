@@ -14,6 +14,8 @@
 | 인터뷰·스캔·영상 | [1차 출처가 있는 공개 사례 3개](docs/CASEBOOK.md) |
 | 170HX 40G 샘플 | [소유자 보고. 실사용 메모리와 연속 부하는 미검증](docs/170HX-40G.md) |
 
+**하드웨어 선택:** [Ryzen AI MAX+ 395 ↔ DGX Spark](docs/max395-vs-dgx-spark.md)
+
 [초판 보기](https://github.com/cat9999aaa/awesome-niche-compute/blob/78c8c038221e8ae6014a58a07ef0aec94457125f/README.ko.md)
 
 ## 2026–2027 니치 컴퓨팅 지도
