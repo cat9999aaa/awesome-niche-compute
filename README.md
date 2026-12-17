@@ -8,6 +8,7 @@
 
 | 交付任务 | 从哪里开始 |
 | --- | --- |
+| 按模型和预算选机器 | [实测数据库、筛选步骤和客户选型单](docs/INFERENCE-SELECTOR.md) |
 | 生图 → 短视频 | [主视觉 PNG、短镜头和可重跑的工作流](docs/WORKFLOWS.md) |
 | 配音 → 数字人 → 字幕 | [WAV、成片和能导回剪辑软件的 SRT](docs/WORKFLOWS.md) |
 | 照片 → 可编辑 3D | [能重开的 Blender 工程、GLB 及尺寸核对](docs/WORKFLOWS.md) |
