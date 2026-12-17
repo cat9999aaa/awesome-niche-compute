@@ -13,7 +13,6 @@
 | 사진 → 편집 가능한 3D | [다시 열 수 있는 Blender 프로젝트, GLB, 치수 확인](docs/WORKFLOWS.md) |
 | 인터뷰·스캔·영상 | [1차 출처가 있는 공개 사례 3개](docs/CASEBOOK.md) |
 | 170HX 40G 샘플 | [소유자 보고. 실사용 메모리와 연속 부하는 미검증](docs/170HX-40G.md) |
-
 | [워크스테이션 북마크](docs/BOOKMARKS.md) | 수집한 프로젝트와 실험 기록 |
 
 **하드웨어 선택:** [Ryzen AI MAX+ 395 ↔ DGX Spark](docs/max395-vs-dgx-spark.md)
