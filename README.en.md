@@ -1,14 +1,30 @@
-# Awesome Niche Compute / Field Guide to Niche Compute
-
-![Awesome Niche Compute: 2026–2027](assets/cover.svg)
+# Your AIGC Workstation
 
 [简体中文](README.md) · [日本語](README.ja.md) · [English](README.en.md) · [한국어](README.ko.md)
+
+![DASHEN LAB / AIGC Workstation](assets/workstation.svg)
+
+Start with what you need to deliver, then pick a machine. Find repeatable workflows, sample hardware and known limits.
+
+| Deliverable | Where to start |
+| --- | --- |
+| Image → short video | [Key visual, short shot and runnable workflow](docs/WORKFLOWS.md) |
+| Voice → avatar → captions | [WAV, video and an SRT you can re-import](docs/WORKFLOWS.md) |
+| Photo → editable 3D | [Reopenable Blender project, GLB and a dimensional check](docs/WORKFLOWS.md) |
+| Interviews, scans and video | [Three public cases with first-party evidence](docs/CASEBOOK.md) |
+| 170HX 40G sample | [Owner-reported; usable memory and sustained load not yet verified](docs/170HX-40G.md) |
+
+[Original edition](https://github.com/cat9999aaa/awesome-niche-compute/blob/78c8c038221e8ae6014a58a07ef0aec94457125f/README.en.md)
+
+## 2026–2027 Field Guide to Niche Compute
+
+![Awesome Niche Compute: 2026–2027](assets/cover.svg)
 
 A field guide to the CMP 170HX, Ryzen AI MAX+ 395, DGX Spark, Optane, Intel Arc and edge devices. Entries explain their purpose, participation or evidence limits. Checked on 2026-12-15. Inclusion is not a purchase recommendation, production certification or commercial license.
 
 ## 🧰 Hardware & communities
 
-- **[Club CMP 170HX](https://github.com/PixelML/club-170hx)** — 170HX community recipes and single/multi-GPU results; include board ID and logs in issues.
+- **[Club CMP 170HX](https://github.com/PixelML/club-170hx)** — 170HX community recipes and single/multi-GPU results; include board model and redacted logs in issues.
 - **[CMP 170HX Technical Wiki](https://github.com/Consensus-Protocol/cmp170hx)** — Community reference for HBM, PCIe and firmware; avoid extrapolating between board revisions.
 - **[amperegen · sunjeewa](https://github.com/sunjeewa/amperegen)** — Specialized CUDA inference; check releases, quantization, context and speculative settings.
 - **[Framework Strix Halo Community](https://community.frame.work/t/amd-strix-halo-ryzen-ai-max-395-gpu-llm-performance-tests/72521)** — Strix Halo field reports; join the forum and list the system, kernel and backend.
