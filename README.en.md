@@ -14,6 +14,8 @@ Start with what you need to deliver, then pick a machine. Find repeatable workfl
 | Interviews, scans and video | [Three public cases with first-party evidence](docs/CASEBOOK.md) |
 | 170HX 40G sample | [Owner-reported; usable memory and sustained load not yet verified](docs/170HX-40G.md) |
 
+| [Workstation bookmarks](docs/BOOKMARKS.md) | Curated projects and experiment notes |
+
 **Hardware routes:** [Ryzen AI MAX+ 395 ↔ DGX Spark](docs/max395-vs-dgx-spark.md)
 
 [Original edition](https://github.com/cat9999aaa/awesome-niche-compute/blob/78c8c038221e8ae6014a58a07ef0aec94457125f/README.en.md)
