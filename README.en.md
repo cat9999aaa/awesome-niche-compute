@@ -8,6 +8,7 @@ Start with what you need to deliver, then pick a machine. Find repeatable workfl
 
 | Deliverable | Where to start |
 | --- | --- |
+| Choose hardware by model and budget | [Measured recipes, comparison steps and buyer worksheet](docs/INFERENCE-SELECTOR.md) |
 | Image → short video | [Key visual, short shot and runnable workflow](docs/WORKFLOWS.md) |
 | Voice → avatar → captions | [WAV, video and an SRT you can re-import](docs/WORKFLOWS.md) |
 | Photo → editable 3D | [Reopenable Blender project, GLB and a dimensional check](docs/WORKFLOWS.md) |
