@@ -14,6 +14,8 @@
 | 访谈、扫描件与视频 | [三条带一手出处的公开案例](docs/CASEBOOK.md) |
 | 170HX 40G 样卡 | [持有人报告；显存实用与连续负载另验](docs/170HX-40G.md) |
 
+**硬件路线:** [Ryzen AI MAX+ 395 ↔ DGX Spark](docs/max395-vs-dgx-spark.md)
+
 [历史版本](https://github.com/cat9999aaa/awesome-niche-compute/blob/78c8c038221e8ae6014a58a07ef0aec94457125f/README.md)
 
 ## 2026~2027 可以收藏的冷门算力地图！
