@@ -14,6 +14,8 @@
 | インタビュー・スキャン・動画 | [一次資料付きの公開事例3件](docs/CASEBOOK.md) |
 | 170HX 40G の実機サンプル | [所有者の報告。実使用容量と連続負荷は未確認](docs/170HX-40G.md) |
 
+| [ワークステーションのブックマーク](docs/BOOKMARKS.md) | 保存したプロジェクトと検証記録 |
+
 **ハードウェアの選び方:** [Ryzen AI MAX+ 395 ↔ DGX Spark](docs/max395-vs-dgx-spark.md)
 
 [初版を読む](https://github.com/cat9999aaa/awesome-niche-compute/blob/78c8c038221e8ae6014a58a07ef0aec94457125f/README.ja.md)
