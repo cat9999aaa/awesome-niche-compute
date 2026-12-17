@@ -8,6 +8,7 @@
 
 | 作りたいもの | 入口 |
 | --- | --- |
+| モデルと予算から機材を選ぶ | [実測データベース・比較手順・選定シート（中国語）](docs/INFERENCE-SELECTOR.md) |
 | 画像 → 短い動画 | [キービジュアル、短い映像、再実行できるワークフロー](docs/WORKFLOWS.md) |
 | 音声 → アバター → 字幕 | [WAV、完成動画、再読み込みできる SRT](docs/WORKFLOWS.md) |
 | 写真 → 編集可能な 3D | [再編集できる Blender ファイル、GLB、寸法確認](docs/WORKFLOWS.md) |
