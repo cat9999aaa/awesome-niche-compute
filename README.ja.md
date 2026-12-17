@@ -1,14 +1,30 @@
-# Awesome Niche Compute / ニッチ計算資源マップ
-
-![Awesome Niche Compute: 2026–2027](assets/cover.svg)
+# あなたの AIGC ワークステーション
 
 [简体中文](README.md) · [日本語](README.ja.md) · [English](README.en.md) · [한국어](README.ko.md)
+
+![DASHEN LAB / AIGC Workstation](assets/workstation.svg)
+
+まず納品物を決め、次に機材を選ぶ。再実行できる手順、実機サンプル、検証の限界をまとめました。
+
+| 作りたいもの | 入口 |
+| --- | --- |
+| 画像 → 短い動画 | [キービジュアル、短い映像、再実行できるワークフロー](docs/WORKFLOWS.md) |
+| 音声 → アバター → 字幕 | [WAV、完成動画、再読み込みできる SRT](docs/WORKFLOWS.md) |
+| 写真 → 編集可能な 3D | [再編集できる Blender ファイル、GLB、寸法確認](docs/WORKFLOWS.md) |
+| インタビュー・スキャン・動画 | [一次資料付きの公開事例3件](docs/CASEBOOK.md) |
+| 170HX 40G の実機サンプル | [所有者の報告。実使用容量と連続負荷は未確認](docs/170HX-40G.md) |
+
+[初版を読む](https://github.com/cat9999aaa/awesome-niche-compute/blob/78c8c038221e8ae6014a58a07ef0aec94457125f/README.ja.md)
+
+## 2026–2027年版 ニッチ計算資源マップ
+
+![Awesome Niche Compute: 2026–2027](assets/cover.svg)
 
 CMP 170HX、Ryzen AI MAX+ 395、DGX Spark、Optane、Intel Arc、エッジ端末の実践ガイド。用途、参加方法、証拠の範囲を記載。2026-12-15確認。掲載は購入推奨、本番認定、商用許諾を意味しません。
 
 ## 🧰 ハードウェアとコミュニティ
 
-- **[Club CMP 170HX](https://github.com/PixelML/club-170hx)** — 170HXの単・複数GPU実測。再現報告には基板IDとログを添えてIssueへ。
+- **[Club CMP 170HX](https://github.com/PixelML/club-170hx)** — 170HXの単・複数GPU実測。再現報告には基板モデルと匿名化したログを添えてIssueへ。
 - **[CMP 170HX Technical Wiki](https://github.com/Consensus-Protocol/cmp170hx)** — HBM、PCIe、ファームウェアの技術Wiki。別の基板リビジョンに結果を外挿しない。
 - **[amperegen · sunjeewa](https://github.com/sunjeewa/amperegen)** — CUDA特化の推論。リリース、量子化、コンテキスト、投機デコードの設定を確認。
 - **[Framework Strix Halo Community](https://community.frame.work/t/amd-strix-halo-ryzen-ai-max-395-gpu-llm-performance-tests/72521)** — Strix Haloの実測スレッド。登録後、機種、カーネル、バックエンドを明記して投稿。
