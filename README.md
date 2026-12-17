@@ -1,14 +1,30 @@
-# Awesome Niche Compute / 冷门算力地图
-
-![Awesome Niche Compute: 2026–2027](assets/cover.svg)
+# 你的 AIGC 工作站
 
 [简体中文](README.md) · [日本語](README.ja.md) · [English](README.en.md) · [한국어](README.ko.md)
+
+![DASHEN LAB / AIGC Workstation](assets/workstation.svg)
+
+先选要交付的东西，再选机器。这里收录可复现的路线、硬件样卡和失败条件。
+
+| 交付任务 | 从哪里开始 |
+| --- | --- |
+| 生图 → 短视频 | [主视觉 PNG、短镜头和可重跑的工作流](docs/WORKFLOWS.md) |
+| 配音 → 数字人 → 字幕 | [WAV、成片和能导回剪辑软件的 SRT](docs/WORKFLOWS.md) |
+| 照片 → 可编辑 3D | [能重开的 Blender 工程、GLB 及尺寸核对](docs/WORKFLOWS.md) |
+| 访谈、扫描件与视频 | [三条带一手出处的公开案例](docs/CASEBOOK.md) |
+| 170HX 40G 样卡 | [持有人报告；显存实用与连续负载另验](docs/170HX-40G.md) |
+
+[历史版本](https://github.com/cat9999aaa/awesome-niche-compute/blob/78c8c038221e8ae6014a58a07ef0aec94457125f/README.md)
+
+## 2026~2027 可以收藏的冷门算力地图！
+
+![Awesome Niche Compute: 2026–2027](assets/cover.svg)
 
 围绕 170HX、Ryzen AI MAX+ 395、DGX Spark、傲腾、Intel Arc 和边缘设备的工程目录。每个入口都给出用途、参与方式或证据边界。更新核对：2026-12-15。收录不代表推荐购买、生产认证或具备商业授权。
 
 ## 🧰 硬件与社区
 
-- **[Club CMP 170HX](https://github.com/PixelML/club-170hx)** — 社区实测；看 170HX 单卡、多卡及模型配方，复现后带板号和日志提 Issue。
+- **[Club CMP 170HX](https://github.com/PixelML/club-170hx)** — 社区实测；看 170HX 单卡、多卡及模型配方，复现后带板卡型号与脱敏日志提 Issue。
 - **[CMP 170HX Technical Wiki](https://github.com/Consensus-Protocol/cmp170hx)** — 社区逆向资料；核对 HBM、PCIe、固件及未解问题，不跨批次外推。
 - **[amperegen · sunjeewa](https://github.com/sunjeewa/amperegen)** — CUDA 专项推理；看 Releases、模型和量化支持，报告上下文与预测解码。
 - **[Framework Strix Halo Community](https://community.frame.work/t/amd-strix-halo-ryzen-ai-max-395-gpu-llm-performance-tests/72521)** — Strix Halo 社区实测。注册论坛回帖时写明机器、内核和后端。
