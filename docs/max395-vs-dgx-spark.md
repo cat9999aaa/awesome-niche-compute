@@ -8,6 +8,8 @@
 
 **如果工作站还要承担 Windows 桌面、剪辑和日常开发，优先研究 Max+ 395。已有 CUDA、vLLM 或 NVIDIA 容器工作流，希望部署独立推理服务，优先研究 DGX Spark。** 两者都值得用自己的模型和任务复测。
 
+先锁定具体模型和预算？用[本地推理选型](INFERENCE-SELECTOR.md)查实测，再回来看这两台的部署差异。
+
 ## 一、先看官方规格
 
 | 项目 | AMD Ryzen AI Max+ 395 | NVIDIA DGX Spark |
