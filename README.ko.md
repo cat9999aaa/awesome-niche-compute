@@ -8,6 +8,7 @@
 
 | 만들 결과물 | 시작점 |
 | --- | --- |
+| 모델과 예산으로 장비 고르기 | [실측 데이터베이스·비교 절차·선정 양식(중국어)](docs/INFERENCE-SELECTOR.md) |
 | 이미지 → 짧은 영상 | [대표 이미지, 짧은 영상과 재실행 가능한 워크플로](docs/WORKFLOWS.md) |
 | 음성 → 아바타 → 자막 | [WAV, 영상 및 편집기에 다시 불러올 수 있는 SRT](docs/WORKFLOWS.md) |
 | 사진 → 편집 가능한 3D | [다시 열 수 있는 Blender 프로젝트, GLB, 치수 확인](docs/WORKFLOWS.md) |
